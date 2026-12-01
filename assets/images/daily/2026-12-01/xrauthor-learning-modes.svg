@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">XRAuthor多种学习形式的厚外教学改造示意</title>
+<desc id="desc">厚外教学设计示意图，并非XRAuthor产品界面。教师先录制桌面操作，再拆成步骤，分别设计视频问题、屏幕互动和可选VR任务。</desc>
+<rect width="1200" height="675" rx="28" fill="#fffdf7"/>
+<text x="64" y="78" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#17674f">厚外 AI 教育项目精选 · 多形式学习材料</text>
+<text x="64" y="132" font-family="Microsoft YaHei, sans-serif" font-size="38" font-weight="700" fill="#183a30">XRAuthor：一段演示，三种学习入口</text>
+<text x="64" y="174" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#465b54">适合步骤清楚、能操作或分类的内容；XR不是每节课都需要</text>
+<rect x="64" y="210" width="1072" height="70" rx="16" fill="#fff0c4" stroke="#d39a20" stroke-width="2"/>
+<text x="88" y="254" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#5d470d">教学用法示意 · 非产品截图 · 研究原型未在厚外运行；源代码许可待作者确认</text>
+<g font-family="Microsoft YaHei, sans-serif">
+<rect x="64" y="335" width="236" height="204" rx="20" fill="#e8f4ee" stroke="#18825e" stroke-width="3"/>
+<circle cx="105" cy="379" r="24" fill="#18825e"/><text x="98" y="388" font-size="24" font-weight="700" fill="#fff">1</text>
+<text x="88" y="432" font-size="23" font-weight="700" fill="#183a30">教师演示</text><text x="88" y="470" font-size="18" fill="#465b54">实体卡片 / 桌面模型</text><text x="88" y="502" font-size="18" fill="#465b54">如等高线模型分层</text>
+<path d="M310 437h42m-12-12 12 12-12 12" stroke="#17674f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="366" y="335" width="236" height="204" rx="20" fill="#e9efff" stroke="#3e65c8" stroke-width="3"/>
+<circle cx="407" cy="379" r="24" fill="#3e65c8"/><text x="400" y="388" font-size="24" font-weight="700" fill="#fff">2</text>
+<text x="390" y="432" font-size="23" font-weight="700" fill="#183a30">录制并分步</text><text x="390" y="470" font-size="18" fill="#465b54">摄像头视频加标记</text><text x="390" y="502" font-size="18" fill="#465b54">预览、切分、修订</text>
+<path d="M612 437h42m-12-12 12 12-12 12" stroke="#17674f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="668" y="335" width="236" height="204" rx="20" fill="#f4edff" stroke="#8258bb" stroke-width="3"/>
+<circle cx="709" cy="379" r="24" fill="#8258bb"/><text x="702" y="388" font-size="24" font-weight="700" fill="#fff">3</text>
+<text x="692" y="432" font-size="23" font-weight="700" fill="#183a30">视频小题</text><text x="692" y="470" font-size="18" fill="#465b54">步骤后加选择题</text><text x="692" y="502" font-size="18" fill="#465b54">先做低门槛版本</text>
+<path d="M914 437h42m-12-12 12 12-12 12" stroke="#17674f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="970" y="335" width="166" height="204" rx="20" fill="#ffe9e2" stroke="#cd5d45" stroke-width="3"/>
+<circle cx="1011" cy="379" r="24" fill="#cd5d45"/><text x="1004" y="388" font-size="24" font-weight="700" fill="#fff">4</text>
+<text x="992" y="432" font-size="22" font-weight="700" fill="#183a30">屏幕互动</text><text x="992" y="470" font-size="18" fill="#465b54">或再扩展</text><text x="992" y="502" font-size="18" fill="#465b54">VR任务</text>
+</g>
+<rect x="64" y="574" width="1072" height="48" rx="12" fill="#183a30"/>
+<text x="88" y="605" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#ffffff">厚外先试想法：户外研学后教师录制一个模型复原演示，再将学习材料挂回班务屏/成长任务页。需先核授权与设备。</text>
+</svg>

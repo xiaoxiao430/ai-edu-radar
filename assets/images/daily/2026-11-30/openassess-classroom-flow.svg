@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">OpenAssess在厚外课堂中的教学改造流程示意</title>
+<desc id="desc">内部教学用法示意，不是OpenAssess产品截图。教师整理题目，学生完成匿名快测，教师查看班级共性，再安排讲解和出口题。</desc>
+<rect width="1200" height="675" rx="28" fill="#fffaf0"/>
+<text x="64" y="78" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#126b53">厚外 AI 教育项目精选 · 教学改造示意</text>
+<text x="64" y="132" font-family="Microsoft YaHei, sans-serif" font-size="38" font-weight="700" fill="#17342c">OpenAssess：一份题，几种用法</text>
+<text x="64" y="174" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#425a52">初中地理 / 历史形成性检查 · 教师先审题，班级看共性</text>
+<rect x="64" y="214" width="1072" height="74" rx="16" fill="#fff0c2" stroke="#dc9f27" stroke-width="2"/>
+<text x="88" y="260" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#644700">内部界面待补 · 本图为教学流程示意，非OpenAssess实际产品截图，未在厚外试用</text>
+<g font-family="Microsoft YaHei, sans-serif">
+<rect x="64" y="344" width="236" height="192" rx="20" fill="#e5f4ee" stroke="#16815e" stroke-width="3"/>
+<circle cx="105" cy="388" r="24" fill="#16815e"/><text x="98" y="397" font-size="24" font-weight="700" fill="#fff">1</text>
+<text x="90" y="444" font-size="24" font-weight="700" fill="#17342c">教师整理题目</text><text x="90" y="482" font-size="18" fill="#425a52">从练习/题库选取</text><text x="90" y="512" font-size="18" fill="#425a52">自编史料与图表题</text>
+<path d="M310 440h42m-12-12 12 12-12 12" stroke="#16815e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="366" y="344" width="236" height="192" rx="20" fill="#e8f0ff" stroke="#356ad3" stroke-width="3"/>
+<circle cx="407" cy="388" r="24" fill="#356ad3"/><text x="400" y="397" font-size="24" font-weight="700" fill="#fff">2</text>
+<text x="392" y="444" font-size="24" font-weight="700" fill="#17342c">学生快测</text><text x="392" y="482" font-size="18" fill="#425a52">课堂投影 / 纸笔</text><text x="392" y="512" font-size="18" fill="#425a52">只用虚构示例数据</text>
+<path d="M612 440h42m-12-12 12 12-12 12" stroke="#16815e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="668" y="344" width="236" height="192" rx="20" fill="#f1e9ff" stroke="#8256bd" stroke-width="3"/>
+<circle cx="709" cy="388" r="24" fill="#8256bd"/><text x="702" y="397" font-size="24" font-weight="700" fill="#fff">3</text>
+<text x="694" y="444" font-size="24" font-weight="700" fill="#17342c">教师看共性</text><text x="694" y="482" font-size="18" fill="#425a52">核对错误分布</text><text x="694" y="512" font-size="18" fill="#425a52">不推断个人画像</text>
+<path d="M914 440h42m-12-12 12 12-12 12" stroke="#16815e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="970" y="344" width="166" height="192" rx="20" fill="#ffe8e3" stroke="#d45843" stroke-width="3"/>
+<circle cx="1011" cy="388" r="24" fill="#d45843"/><text x="1004" y="397" font-size="24" font-weight="700" fill="#fff">4</text>
+<text x="992" y="444" font-size="23" font-weight="700" fill="#17342c">讲解与</text><text x="992" y="475" font-size="23" font-weight="700" fill="#17342c">出口题</text><text x="992" y="512" font-size="17" fill="#425a52">用新题再检查</text>
+</g>
+<text x="64" y="610" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#52665f">页面展示的是厚外的改造设想；OpenAssess原生功能以项目README为准。学生数据不上传，不自动写入成长档案。</text>
+</svg>
