@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-11-15",
+  "verifiedAt": "2026-12-01",
   "account": {
     "name": "OurTeacher App",
     "url": "https://www.douyin.com/user/MS4wLjABAAAAAq_DPKtVxWmXbAOFcv2WtcRHNbN9aMzs_LVs0fdJu70",
@@ -10,22 +10,22 @@
   "coverage": {
     "reportedAccountTotal": 2394,
     "reportedAccountTotalContext": "用户提供的主页截图显示2394件作品；不是本轮实时拉取的作品总数。",
-    "discoveredCount": 83,
+    "discoveredCount": 84,
     "originalBaselineCount": 34,
-    "newDiscoveredCount": 49,
-    "directPostCount": 77,
+    "newDiscoveredCount": 50,
+    "directPostCount": 78,
     "unresolvedPostLinks": 6,
     "includedCount": 32,
     "mergedCount": 26,
-    "excludedCount": 25,
+    "excludedCount": 26,
     "retainedSourceCount": 58,
     "complete": false,
     "limitation": "主页正常请求返回空内容，未认证的公开作品列表接口返回403，封面CDN部分返回403或超时；搜索与聚合页不能证明覆盖全账号。聚合页会变动推荐条目，未把聚合页编号当成作品编号。",
     "nextStep": "取得通过平台正常公开页面或账号合法导出得到的作品清单后，按作品ID去重导入；先核对作者和内容，补齐未覆盖作品，再做纳入、合并或排除。没有完整清单前保持“未完成全量核对”。",
-    "officialAccountRecordCount": 79,
+    "officialAccountRecordCount": 80,
     "otherAuthorExcludedCount": 4,
     "qualityReview": "纯外观、仅有题名和效果宣传不列入默认实用清单；同功能版本或装饰素材仅合并留源。数量表示资料记录，不等于独立产品或功能数。",
-    "newOfficialPostCount": 45
+    "newOfficialPostCount": 46
   },
   "selectionPolicy": {
     "include": "有明确教学、班级工作或运行支持任务，能说明操作、输入输出或验收点。",
@@ -72,6 +72,10 @@
     {
       "endpointType": "2026-11-15账号与班务大屏教程正常请求",
       "result": "账号HTTP200、0字节；视频直链HTTP200、72914字节空body加脚本外壳，无可读题名或封面。搜索索引能核题名、作者、日期与直链，未取得账号作品目录。"
+    },
+    {
+      "endpointType": "2026-12-01公开搜索索引补查",
+      "result": "发现1条OurTeacher App作品“互动工具可以置顶了”，仅有题名和作者索引；直达作品页无可读正文。因仅为入口便利信息且不能核具体教学内容，已作为排除项留记录；账号全量列表仍不可访问。"
     }
   ],
   "items": [
@@ -3546,6 +3550,30 @@
       ],
       "category": "班级与成长",
       "mappingNote": "沿用班务大屏场景作来源关联；不扩大实际教学覆盖。"
+    },
+    {
+      "id": "dy-video-7711320523619241243",
+      "postId": "7711320523619241243",
+      "title": "互动工具可以置顶了",
+      "url": "https://www.douyin.com/video/7711320523619241243",
+      "sourcePage": "https://www.douyin.com/video/7711320523619241243",
+      "author": "OurTeacher App",
+      "authorStatus": "公开抖音搜索索引标明OurTeacher App作者；原始作品页仅返回空正文，未通过同名账号推断。",
+      "publishedAt": null,
+      "verifiedAt": "2026-12-01",
+      "sourceType": "公开抖音搜索索引",
+      "linkKind": "作品直链",
+      "summary": "搜索索引只确认“互动工具可置顶”这一入口调整的题名和作者，未提供完整教程正文；属于工具导航便利性信息，不能确认具体设置步骤或新增课堂能力。",
+      "reviewStatus": "已核搜索索引题名、作者与原作直链；直接打开作品页无可读正文，未播放或登录试用。",
+      "newCapabilityVerified": false,
+      "valueReason": "入口置顶可能减少教师打开常用课堂工具的时间，但仅凭标题无法确认支持范围或操作路径；不作为独立开发需求。",
+      "relatedSceneIds": [],
+      "relatedToolIds": [],
+      "decision": "exclude",
+      "duplicateOf": null,
+      "images": [],
+      "note": "仅为入口便利性更新，缺少正文和具体教学应用说明，按筛选规则暂不纳入实用场景库。",
+      "trialStatus": "未完整播放视频；未登录试用或课堂验证。"
     }
   ],
   "researchRounds": [
@@ -3562,6 +3590,13 @@
       "newOfficialPostLinks": 1,
       "recoveredExistingLinks": 0,
       "scope": "普通账号主页仍无作品列表；作品页公开搜索索引补得班务大屏教程1条，正常作品请求只有空body加脚本外壳。按既有功能合并留源，不把评论需求或作者规划当作现成功能，原封面与完整操作待核。"
+    },
+    {
+      "round": "2026-12-01公开OurTeacher账号补查",
+      "queryCount": 3,
+      "newOfficialPostLinks": 1,
+      "recoveredExistingLinks": 0,
+      "scope": "公开搜索索引发现1条官方“互动工具可以置顶了”更新；仅核题名、作者与直链，作品页无正文。作为入口导航便利性信息排除，不据此扩写功能。账号主页未取得完整作品清单，coverage.complete继续为false。"
     }
   ]
 }
