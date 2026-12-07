@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-08",
   "account": {
     "name": "OurTeacher App",
     "url": "https://www.douyin.com/user/MS4wLjABAAAAAq_DPKtVxWmXbAOFcv2WtcRHNbN9aMzs_LVs0fdJu70",
@@ -76,6 +76,14 @@
     {
       "endpointType": "2026-12-01公开搜索索引补查",
       "result": "发现1条OurTeacher App作品“互动工具可以置顶了”，仅有题名和作者索引；直达作品页无可读正文。因仅为入口便利信息且不能核具体教学内容，已作为排除项留记录；账号全量列表仍不可访问。"
+    },
+    {
+      "endpointType": "2026-12-03 OurTeacher公开搜索索引复核",
+      "result": "重复发现2026-11-23作品“互动工具可以置顶了”（作品ID 7711320523619241243）；可核题名、作者、发布日期，直达作品页无可读正文。与12月1日排除记录为同一作品，不重复添加。未取得完整账号作品清单。"
+    },
+    {
+      "endpointType": "2026-12-08 OurTeacher公开搜索索引复核",
+      "result": "再次检索命中2026-11-23作品“互动工具可以置顶了”（作品ID 7711320523619241243），与12月1日记录为同一条；可核题名、作者、日期，正文仍不可读。不重复计入作品或推断具体教学能力，完整账号列表仍不可访问。"
     }
   ],
   "items": [
@@ -3597,6 +3605,20 @@
       "newOfficialPostLinks": 1,
       "recoveredExistingLinks": 0,
       "scope": "公开搜索索引发现1条官方“互动工具可以置顶了”更新；仅核题名、作者与直链，作品页无正文。作为入口导航便利性信息排除，不据此扩写功能。账号主页未取得完整作品清单，coverage.complete继续为false。"
+    },
+    {
+      "round": "2026-12-03公开OurTeacher账号复核",
+      "queryCount": 3,
+      "newOfficialPostLinks": 0,
+      "recoveredExistingLinks": 1,
+      "scope": "复查公开搜索与可读作品页，确认仅重复发现11月23日“互动工具可以置顶了”索引；作品正文仍不可读，不新增、不推断教学能力。账号主页/完整目录仍未取得，coverage.complete保持false。"
+    },
+    {
+      "round": "2026-12-08公开OurTeacher账号复核",
+      "queryCount": 3,
+      "newOfficialPostLinks": 0,
+      "recoveredExistingLinks": 1,
+      "scope": "复查公开搜索与原始作品页，重新命中已记录的11月23日入口置顶作品；无新增可读教学内容，按原筛选规则不重复入库，coverage.complete继续为false。"
     }
   ]
 }

@@ -197,7 +197,7 @@
   function coverMarkup(r,img,quick=false){
     const title=String(r.title).split(' · '),name=title.length>1?title[0]:r.title;
     const use=title.length>1?title.slice(1).join(' · '):r.learningGoal||r.catalogSummary||r.summary;
-    const real=isRealImage(img),source=safeImage(img.thumbnailSrc||img.src)||placeholder(r.title,r.category),visual=real||(/示意/.test(img.type||'')&&/\.png(?:$|[?#])/i.test(source));
+    const real=isRealImage(img),source=safeImage(img.thumbnailSrc||img.src)||placeholder(r.title,r.category),visual=real||(/示意/.test(img.type||'')&&/\.(?:png|svg)(?:$|[?#])/i.test(source));
     return `<button class="card-picture ${visual?'has-real-image':'reference-cover'}" data-detail="${esc(r.id)}" aria-label="查看${esc(r.title)}详情"><span class="cover-heading"><strong>${esc(shortText(name,23))}</strong>${!quick&&title.length>1?`<span>${esc(shortText(use,34))}</span>`:''}</span><span class="cover-visual">${visual?`<img src="${esc(source)}" alt="${esc(img.caption||r.title)}" loading="lazy" decoding="async" width="800" height="480">`: ''}${!visual?`<span class="reference-purpose">${esc(shortText(use,46))}</span>`:''}</span><span class="image-label">${esc(coverLabel(img))}</span></button>`;
   }
   function pathGallery(){
