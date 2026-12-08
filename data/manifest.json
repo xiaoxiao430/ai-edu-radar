@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastSuccessAt": "2026-12-08T00:10:02+08:00",
-  "latestDate": "2026-12-08",
+  "lastSuccessAt": "2026-12-09T01:38:30+08:00",
+  "latestDate": "2026-12-09",
   "status": "partial",
-  "message": "新增3项教师备课、学习反馈与中学辅导参考；OurTeacher近期入口更新复核仍无可读正文，账号全量作品清单未取得。累计100项精选。",
+  "message": "新增5项备课、互动学习、自主复习与教师审核反馈参考；无实测结论，OurTeacher账号全量作品清单仍未取得。累计105项精选。",
   "dates": [
+    {
+      "date": "2026-12-09",
+      "path": "data/daily/2026-12-09.json",
+      "count": 5
+    },
     {
       "date": "2026-12-08",
       "path": "data/daily/2026-12-08.json",
@@ -81,5 +86,5 @@
       "count": 10
     }
   ],
-  "revision": 19
+  "revision": 20
 }
