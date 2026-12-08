@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-09",
   "account": {
     "name": "OurTeacher App",
     "url": "https://www.douyin.com/user/MS4wLjABAAAAAq_DPKtVxWmXbAOFcv2WtcRHNbN9aMzs_LVs0fdJu70",
@@ -84,6 +84,14 @@
     {
       "endpointType": "2026-12-08 OurTeacher公开搜索索引复核",
       "result": "再次检索命中2026-11-23作品“互动工具可以置顶了”（作品ID 7711320523619241243），与12月1日记录为同一条；可核题名、作者、日期，正文仍不可读。不重复计入作品或推断具体教学能力，完整账号列表仍不可访问。"
+    },
+    {
+      "checkedAt": "2026-12-09",
+      "endpointType": "OurTeacher公开搜索与官方账号作品页复核",
+      "result": "再次检索命中2026-11-23作品“互动工具可以置顶了”（作品ID 7711320523619241243），与既有条目相同；题名、作者、日期可核，正文不可读。本轮无新增可读教学内容，未重复入库。公开主页作品列表仍无法读取，coverage.complete继续为false。",
+      "sourceUrls": [
+        "https://www.douyin.com/video/7711320523619241243"
+      ]
     }
   ],
   "items": [
@@ -3619,6 +3627,13 @@
       "newOfficialPostLinks": 0,
       "recoveredExistingLinks": 1,
       "scope": "复查公开搜索与原始作品页，重新命中已记录的11月23日入口置顶作品；无新增可读教学内容，按原筛选规则不重复入库，coverage.complete继续为false。"
+    },
+    {
+      "round": "2026-12-09公开OurTeacher账号复核",
+      "queryCount": 3,
+      "newOfficialPostLinks": 0,
+      "recoveredExistingLinks": 1,
+      "scope": "使用公开搜索结果再次核对官方账号入口；命中既有2026-11-23作品，无新增可读教学用法。公开主页列表仍不可读，未绕过登录或访问限制；不新增记录，coverage.complete维持false。"
     }
   ]
 }
