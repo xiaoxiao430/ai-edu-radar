@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "lastSuccessAt": "2026-12-09T08:32:19+08:00",
-  "latestDate": "2026-12-09",
+  "lastSuccessAt": "2026-12-16T12:05:37+08:00",
+  "latestDate": "2026-12-16",
   "status": "partial",
-  "message": "新增5项备课、互动学习、自主复习与教师审核反馈参考，并补记DeepTutor v1.7.5重大更新；无实测结论，OurTeacher账号全量作品清单仍未取得。累计105项去重精选。",
+  "message": "新增5项课堂互动、作业、课件、地理和家校沟通参考；未开展软件或课堂实测。",
   "dates": [
+    {
+      "date": "2026-12-16",
+      "path": "data/daily/2026-12-16.json",
+      "count": 5
+    },
     {
       "date": "2026-12-09",
       "path": "data/daily/2026-12-09.json",
@@ -86,5 +91,5 @@
       "count": 10
     }
   ],
-  "revision": 21
+  "revision": 22
 }

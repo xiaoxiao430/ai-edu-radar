@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-16",
+  "verifiedAt": "2026-12-16T12:05:37+08:00",
+  "selectionNote": "本期收录5项，覆盖课堂互动、作业订正、课件、地理复习和家校公告。公开资料核对后，其他候选与既有备课或测验工具重合，未凑足10项；未运行项目或进行厚外课堂实测。OurTeacher完整作品目录仍未取得。",
+  "projects": [
+    {
+      "id": "repo:virtuos/abstimmbar",
+      "type": "project",
+      "repository": "virtUOS/abstimmbar",
+      "url": "https://github.com/virtUOS/abstimmbar",
+      "title": "abstimmBAR · 班务屏投票与即时反馈",
+      "publicationType": "首次收录的基础项目；非当日发布",
+      "reviewStatus": "12月16日核对公开README、许可与可访问入口；未安装运行、连接模型或开展课堂实测。",
+      "summary": "教师控制大屏题目，学生扫码匿名作答，实时呈现分布；另有自定节奏练习和自测。",
+      "category": "课堂互动与学情分析",
+      "stages": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "通用",
+        "英语",
+        "地理",
+        "历史"
+      ],
+      "priority": "建议先试",
+      "effort": "中",
+      "why": [
+        "厚外班务屏可复用投屏入口，把投票分布作为教师决定是否追问的提示，不把匿名投票记入个人成长档案。",
+        "初中地理用地图判断，历史用史料立场，英语用语篇推断；小学用少量图形选项，高中加入理由讨论。"
+      ],
+      "teaching": "地理课先让学生判断等高线地形，再显示选项分布，教师追问错误理由后重投。",
+      "existing": "先检查班务屏是否已有互动入口；只接教师创建的题集和匿名聚合结果，个人记录须另经授权。",
+      "mvp": [
+        "教师建三道题并在班务屏控制开始、结束和揭晓。",
+        "生成临时加入码，学生匿名提交；大屏只显示总数和分布。",
+        "导出本课聚合数据，教师写下下次教学调整。"
+      ],
+      "acceptance": [
+        "截止后拒收迟到答案，重复提交有明确处理。",
+        "断网、重连、空场与大屏字号可用；不展示学生身份。"
+      ],
+      "capabilities": [
+        "官方列出教师控制直播投票、自定节奏测验和自测。",
+        "支持选择、排序、开放文本、词云、矩阵等题型，结果可导出CSV。",
+        "支持LTI 1.3与教师OIDC；AI助手默认需另配置。"
+      ],
+      "dependencies": [
+        "自托管需服务端及部署维护；LTI和OIDC需对接学校身份系统。",
+        "可选模型服务另核数据流和费用。"
+      ],
+      "limitations": [
+        "项目面向高校，未验证中小学终端与网络；匿名投票不能替代个体评价。",
+        "官方说明生产LMS人工验收仍待完成；截图为作者演示。"
+      ],
+      "license": "Apache-2.0代码许可；部署及第三方组件、题目素材另核。",
+      "commercial": "可评估课堂互动题库迁移和教师培训，需核算部署与维护成本。",
+      "promptNotes": [
+        "先检查班务屏互动入口，增量实现教师控制的匿名投票。",
+        "以初中地理等高线题为例，保存题目版本、截止状态和聚合分布。",
+        "验证重连、重复提交与大屏展示；不将匿名结果写入个人成长档案。"
+      ],
+      "relatedScenes": [
+        "ot-scene-C12",
+        "ot-scene-C13",
+        "ot-scene-C34",
+        "ot-scene-C38"
+      ],
+      "sources": [
+        {
+          "title": "virtUOS/abstimmbar 官方README",
+          "url": "https://github.com/virtUOS/abstimmbar#readme",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "官方代码许可",
+          "url": "https://github.com/virtUOS/abstimmbar/blob/main/LICENSE",
+          "date": "2026-12-16"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/daily/2026-12-16/abstimmbar-presenter.jpg",
+          "type": "官方项目界面截图",
+          "caption": "官方README演示的教师投屏结果页，显示投票分布；非厚外课堂实测。",
+          "sourceUrl": "https://raw.githubusercontent.com/virtUOS/abstimmbar/main/docs/screenshots/presenter.png"
+        }
+      ]
+    },
+    {
+      "id": "repo:openworksheets/openworksheets.github.io",
+      "type": "project",
+      "repository": "openworksheets/openworksheets.github.io",
+      "url": "https://github.com/openworksheets/openworksheets.github.io",
+      "title": "OpenWorksheets · 把讲义变成可订正练习",
+      "publicationType": "首次收录的基础项目；非当日发布",
+      "reviewStatus": "12月16日核对公开README、许可与可访问入口；未安装运行、连接模型或开展课堂实测。",
+      "summary": "在PDF或图片上放置填空、配对、排序等字段，配置答案后生成浏览器练习，教师可打开提交文件复核。",
+      "category": "作业与反馈",
+      "stages": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "英语",
+        "地理",
+        "历史"
+      ],
+      "priority": "建议先试",
+      "effort": "中",
+      "why": [
+        "厚外已有成长档案，可只记录教师确认的订正摘要，练习本身作为现有作业入口的附件。",
+        "初中英语做语篇填空，地理做图例配对，历史做时间线排序；小学减少文字，高中保留开放解释由教师评阅。"
+      ],
+      "teaching": "以自编英语短文设置三处填空和一处排序，学生查看反馈后订正，教师检查开放解释。",
+      "existing": "先核已有作业提交与档案字段，保留原作业版本，仅增加练习包与教师审核的订正摘要。",
+      "mvp": [
+        "用自编PDF标注填空、配对与排序，设置可接受答案。",
+        "导出练习包并由教师确认后发布；学生提交结果文件。",
+        "开放长答保留教师评分，订正前后分开保存。"
+      ],
+      "acceptance": [
+        "大小写、空格和多答案规则可复核；长答不自动定分。",
+        "检查提交文件被改动、权限与无网条件；教师可撤回未审核反馈。"
+      ],
+      "capabilities": [
+        "官方列出填空、选择、配对、排序、拖放及长答等字段。",
+        "支持独立网页、SCORM 1.2和IMS CP导出；提交可由教师打开检查。",
+        "支持可选加密；公开链接托管与外部媒体可能涉及第三方。"
+      ],
+      "dependencies": [
+        "浏览器运行；分发文件需要可访问的托管位置或离线传递。",
+        "SCORM成绩回传需兼容平台，不能假定厚外现有系统支持。"
+      ],
+      "limitations": [
+        "代码AGPLv3，内容CC BY-SA 4.0；网络服务改造和素材授权需核对。",
+        "不保证自动评分适用于开放题；录音和图片需单独处理。"
+      ],
+      "license": "代码AGPLv3；官方另列内容CC BY-SA 4.0，第三方素材另核。",
+      "commercial": "可评估讲义交互化和模板服务，先核实授权、导出兼容与维护工时。",
+      "promptNotes": [
+        "先查已有作业入口，设计讲义标注、练习发布、提交与订正流程。",
+        "以英语短文和地理图例为样例，区分自动判定与教师审核题。",
+        "验收答案归一化、导出、断网和权限；不上传真实学生信息。"
+      ],
+      "relatedScenes": [
+        "ot-scene-C15",
+        "ot-scene-C21",
+        "ot-scene-C28",
+        "ot-scene-C46"
+      ],
+      "sources": [
+        {
+          "title": "openworksheets/openworksheets.github.io 官方README",
+          "url": "https://github.com/openworksheets/openworksheets.github.io#readme",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "官方代码许可",
+          "url": "https://github.com/openworksheets/openworksheets.github.io/blob/main/LICENSE",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "OpenWorksheets 官方使用指南与隐私说明",
+          "url": "https://openworksheets.github.io/",
+          "date": "2026-12-16"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/daily/2026-12-16/openworksheets-github-io.svg",
+          "type": "教学用法示意图（内部界面待补）",
+          "caption": "厚外教学改造流程示意，非原产品界面截图。",
+          "sourceUrl": "https://github.com/openworksheets/openworksheets.github.io#readme"
+        }
+      ]
+    },
+    {
+      "id": "repo:marcchehab/eduskript",
+      "type": "project",
+      "repository": "marcchehab/eduskript",
+      "url": "https://github.com/marcchehab/eduskript",
+      "title": "Eduskript · 一页课件兼作练习与展示",
+      "publicationType": "首次收录的基础项目；非当日发布",
+      "reviewStatus": "12月16日核对公开README、许可与可访问入口；未安装运行、连接模型或开展课堂实测。",
+      "summary": "用Markdown组织课程页，将图文、互动代码或测验放在同一页，教师可投屏并查看班级练习概况。",
+      "category": "课程资源与互动课件",
+      "stages": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "数学",
+        "信息技术",
+        "地理",
+        "教师发展"
+      ],
+      "priority": "第二批",
+      "effort": "高",
+      "why": [
+        "厚外班务屏可链接经审定的课件页，教师将讲解和检查放在同一段；成长档案只接审核后的成果。",
+        "初中地理可在图文间加入读图题，高中信息技术可插入代码和SQL练习；小学若采用需另做适龄设计。"
+      ],
+      "teaching": "高中信息技术课以一页SQL材料讲解、运行查询并检查结果；地理课替换为图例判断。",
+      "existing": "先核现有课件库能否承载交互页，优先采用独立课件链接；不另建账号体系。",
+      "mvp": [
+        "以Markdown编写一页课件，插入一道检查题和参考说明。",
+        "教师预览并发布到班务屏；收集匿名汇总或演示结果。",
+        "验证内容版本与课后复习入口，再评估正式系统对接。"
+      ],
+      "acceptance": [
+        "课件编辑后保留版本，投屏与手机均可读。",
+        "SQL练习隔离运行，教师能检查题目和反馈；未授权者不能查看班级记录。"
+      ],
+      "capabilities": [
+        "官方介绍Markdown、数学公式、代码及浏览器SQL练习、自动检查。",
+        "支持教师页面、协作权限、版本回滚；官网列出展示和批注能力。"
+      ],
+      "dependencies": [
+        "Next.js、PostgreSQL、Prisma等服务组件；开发环境需相应工具。",
+        "部分AI反馈需要另核模型配置与数据去向。"
+      ],
+      "limitations": [
+        "面向高中和高等教育，未验证初中适配；完整部署运维投入较高。",
+        "AGPL-3.0代码许可，网络提供修改版需核查源码义务；课件与外部模拟素材另核。"
+      ],
+      "license": "仓库声明AGPL-3.0；课件、组件与外部模拟素材分别核对。",
+      "commercial": "可评估学科课件制作、模板迁移和教师培训服务，需审查许可及素材权利。",
+      "promptNotes": [
+        "先检查厚外课件库和班务屏，设计一个Markdown课件页面适配器。",
+        "支持教师预览、一道互动题、版本及发布状态；用合成数据检查。",
+        "核对权限、导出和AGPL要求，再决定是否接班级系统。"
+      ],
+      "relatedScenes": [
+        "ot-scene-C09",
+        "ot-scene-C12",
+        "ot-scene-C34",
+        "ot-scene-C49"
+      ],
+      "sources": [
+        {
+          "title": "marcchehab/eduskript 官方README",
+          "url": "https://github.com/marcchehab/eduskript#readme",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "官方代码许可",
+          "url": "https://github.com/marcchehab/eduskript/blob/main/LICENSE",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Eduskript 官方教学示例与手册入口",
+          "url": "https://eduskript.org/",
+          "date": "2026-12-16"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/daily/2026-12-16/eduskript.svg",
+          "type": "教学用法示意图（内部界面待补）",
+          "caption": "厚外教学改造流程示意，非原产品界面截图。",
+          "sourceUrl": "https://github.com/marcchehab/eduskript#readme"
+        }
+      ]
+    },
+    {
+      "id": "repo:aguilera128/study-world-map",
+      "type": "project",
+      "repository": "aguilera128/study-world-map",
+      "url": "https://github.com/aguilera128/study-world-map",
+      "title": "Study World Map · 地球仪与平面图对照",
+      "publicationType": "首次收录的基础项目；非当日发布",
+      "reviewStatus": "12月16日核对公开README、许可与可访问入口；未安装运行、连接模型或开展课堂实测。",
+      "summary": "将可旋转地球仪和平面地图关联，提供地点定位、首都等练习及间隔复习。",
+      "category": "地理互动与自主复习",
+      "stages": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "地理",
+        "通用"
+      ],
+      "priority": "第二批",
+      "effort": "中",
+      "why": [
+        "厚外地理课可在班务屏切换球面和平面，要求学生解释投影与位置关系；复习记录经教师确认后才进入成长档案。",
+        "小学以方位和轮廓识别为主，初中加入经纬度与读图，高中结合投影变形讨论。"
+      ],
+      "teaching": "用教师选定的区域让学生先在球面定位，再到平面图寻找并解释相对位置。",
+      "existing": "检查现有地图素材及班务屏展示方式；先做自编区域练习，不复制个人排行榜。",
+      "mvp": [
+        "选少量经审核的地理对象，提供球面与平面切换。",
+        "教师设置定位题、提示和复习列表，学生先答再看反馈。",
+        "导出匿名练习汇总；地图边界与名称由教师核对。"
+      ],
+      "acceptance": [
+        "球面和平面选中同一对象，键盘和触屏可操作。",
+        "错题按计划再现，教师可修正争议名称；离线模式需实际核验。"
+      ],
+      "capabilities": [
+        "官方列出3D地球仪与2D地图切换、定位和多种地理测验。",
+        "按题型使用Leitner盒安排复习；本地保存进度，可选跨设备同步。"
+      ],
+      "dependencies": [
+        "Vite、React、three.js；源码开发需Node和pnpm。",
+        "同步与排行榜等可选功能需数据库，天气卫星等图层可能外联。"
+      ],
+      "limitations": [
+        "未验证实际地图准确性和中文适配，涉及边界名称须由学科教师审核。",
+        "AGPL-3.0代码许可；地图、图层和外部数据许可分别核对。"
+      ],
+      "license": "仓库声明AGPL-3.0；地图、图层和数据各自许可另核。",
+      "commercial": "可评估地理课件制作与校本题库服务，先核地图授权及设备性能。",
+      "promptNotes": [
+        "检查班务屏地图展示能力，先实现少量区域的球面和平面定位。",
+        "为每题保存对象、来源、答题与复习状态；教师审核边界和名称。",
+        "验收触屏、低性能设备、离线资源与无个人排名。"
+      ],
+      "relatedScenes": [
+        "ot-scene-C12",
+        "ot-scene-C13",
+        "ot-scene-C35",
+        "ot-scene-C47"
+      ],
+      "sources": [
+        {
+          "title": "aguilera128/study-world-map 官方README",
+          "url": "https://github.com/aguilera128/study-world-map#readme",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "官方代码许可",
+          "url": "https://github.com/aguilera128/study-world-map/blob/main/LICENSE",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "4-H 地理空间项目式课程实践参考（非本项目验证）",
+          "url": "https://github.com/national4hgeospatialteam/curriculum",
+          "date": "2026-12-16"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/daily/2026-12-16/study-world-map.svg",
+          "type": "教学用法示意图（内部界面待补）",
+          "caption": "厚外教学改造流程示意，非原产品界面截图。",
+          "sourceUrl": "https://github.com/aguilera128/study-world-map#readme"
+        }
+      ]
+    },
+    {
+      "id": "repo:theovanstratum1953/notipa",
+      "type": "project",
+      "repository": "Theovanstratum1953/notipa",
+      "url": "https://github.com/Theovanstratum1953/notipa",
+      "title": "Notipa · 家校公告与监护关系",
+      "publicationType": "首次收录的基础项目；非当日发布",
+      "reviewStatus": "12月16日核对公开README、许可与可访问入口；未安装运行、连接模型或开展课堂实测。",
+      "summary": "学校、教师和监护人按学校与班级管理公告，监护人查看关联孩子的通知及已读状态。",
+      "category": "家校沟通与班级管理",
+      "stages": [
+        "幼儿园",
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "班级管理",
+        "家园共育",
+        "学校事务"
+      ],
+      "priority": "待核后排",
+      "effort": "高",
+      "why": [
+        "厚外已有班务屏与成长档案，可参考公告草稿、发布、已读的边界，优先复用现有家校联系入口。",
+        "跨学部公告可按班级与学段过滤；幼儿园与小学由监护人接收，初高中须按学校规则确认学生与监护人可见范围。"
+      ],
+      "teaching": "班主任发布一次户外成长活动安排，监护人查看关联班级公告并确认阅读。",
+      "existing": "先核现有家校平台的身份与消息权限；只补充公告草稿、审核和已读摘要，避免重复建通讯录。",
+      "mvp": [
+        "用虚构班级和监护关系创建公告草稿。",
+        "教师审核后按班级发布，监护人只见关联内容。",
+        "记录已读状态与撤回操作；先不启用推送和短信。"
+      ],
+      "acceptance": [
+        "跨学校、跨班级、解绑后的账号均不能越权查看。",
+        "草稿不外显，已读与送达分开显示，撤回有记录。"
+      ],
+      "capabilities": [
+        "官方README列出学校、人员、班级、学生和监护关系管理。",
+        "支持班级或学校公告草稿发布、监护人过滤与已读；可选网页推送。",
+        "短信邀请仍列为待开发。"
+      ],
+      "dependencies": [
+        "Django、Python、数据库；生产环境建议PostgreSQL与部署维护。",
+        "推送需单独配置服务密钥和用户授权，本期不启用。"
+      ],
+      "limitations": [
+        "项目仍在开发，权限隔离与监护关系必须独立验证；不得用真实名单试验。",
+        "MIT代码许可；消息、隐私与数据保留规则需校方审核。"
+      ],
+      "license": "仓库声明MIT代码许可；保留版权及许可声明。",
+      "commercial": "可评估公告流程适配和运维服务；不把学生联系方式用于商业推广。",
+      "promptNotes": [
+        "先检查现有家校平台和班级权限，只设计公告草稿、审核、发布、已读。",
+        "使用虚构监护关系测试跨班、解绑和撤回；禁止公开学生名单。",
+        "暂不接短信或推送，明确数据保留、审计和教师权限。"
+      ],
+      "relatedScenes": [
+        "ot-scene-C01",
+        "ot-scene-C02",
+        "ot-scene-C40"
+      ],
+      "sources": [
+        {
+          "title": "Theovanstratum1953/notipa 官方README",
+          "url": "https://github.com/Theovanstratum1953/notipa#readme",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "官方代码许可",
+          "url": "https://github.com/Theovanstratum1953/notipa/blob/main/LICENSE",
+          "date": "2026-12-16"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/daily/2026-12-16/notipa.svg",
+          "type": "教学用法示意图（内部界面待补）",
+          "caption": "厚外教学改造流程示意，非原产品界面截图。",
+          "sourceUrl": "https://github.com/Theovanstratum1953/notipa#readme"
+        }
+      ]
+    }
+  ]
+}
