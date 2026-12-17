@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-17",
+  "verifiedAt": "2026-12-17T14:20:00+08:00",
+  "selectionNote": "本期收录1项：Tangible提供代码、官方文档、交互课程示例及Apache-2.0许可，可明确设计一个厚外地理微课最小试点。其他候选要么与现有课件/练习目录重复，要么缺少可核能力或清楚的许可信息，故不凑足10项。图为厚外教学用法示意，不是原产品界面截图；未运行项目或开展课堂实测。OurTeacher完整抖音作品目录仍未取得。",
+  "projects": [
+    {
+      "id": "repo:scienceetonnante/tangible",
+      "type": "project",
+      "repository": "scienceetonnante/tangible",
+      "url": "https://github.com/scienceetonnante/tangible",
+      "title": "Tangible · 旁白同步的可交互微课",
+      "publicationType": "首次收录的近期更新项目（仓库于2026-12-08更新）",
+      "reviewStatus": "12月17日核对官方README、文档、示例入口与Apache-2.0许可；未安装运行、连接模型或开展厚外课堂实测。",
+      "summary": "把浏览器交互场景、讲解文本和画面变化编排在同一条时间线上，制作可暂停、跳转和操作的讲解式课程；AI助教为可选能力。",
+      "category": "交互课件与探究学习",
+      "stages": [
+        "初中",
+        "高中",
+        "职教大学"
+      ],
+      "subjects": [
+        "地理",
+        "物理",
+        "科学",
+        "综合实践"
+      ],
+      "priority": "建议先试",
+      "effort": "中",
+      "why": [
+        "厚外已有班务屏和成长档案，可先把一节讲解内容变成单页交互微课，用班务屏投放并由教师组织暂停讨论；首版只记录教师备课版本和课堂反馈，不把操作轨迹自动当作学生成长评价。",
+        "初中地理可改编为迎风坡/背风坡降水过程，物理可做变量改变后的现象观察；小学可降低变量数量，高中可增加模型假设与数据解释，跨学部复用同一编排骨架。",
+        "课堂中可先复用已有成长档案链接或班务屏入口，不另建学生账户、家校通讯录或排行榜；先验证互动是否帮助学生解释概念，再评估课件制作服务。"
+      ],
+      "teaching": "初中地理以山地迎风坡降水为例：先播放教师旁白并同步显示气流路径，暂停让学生预测两侧降水差异，再拖动风向或坡面参数观察变化，最后用一句话解释因果。地图与气象结论由学科教师审核。",
+      "existing": "先检查现有班务屏和课件库是否支持嵌入或链接；第一版做一个独立页面，不接学生身份、成绩和档案API。",
+      "mvp": [
+        "建一份单场景微课：TypeScript交互画面、Markdown旁白/字幕及同步提示、YAML配置；首版采用自绘SVG或Canvas。",
+        "提供播放、暂停、时间跳转、一个可操作变量和教师预览；把提示问题安排在适合讨论的位置。",
+        "使用静音本地预览和合成课堂内容，教师确认地理概念与讲解文字后再发布到现有班务屏链接。",
+        "AI问答、托管语音和班级学习记录均不纳入首版。"
+      ],
+      "acceptance": [
+        "跳转到任意时间点都能呈现对应场景状态，暂停后仍可操作变量；字幕与画面提示不会错位。",
+        "大屏和手机可读、键盘及触控可完成变量操作，教师可以撤回或修改错误讲解。",
+        "用无真实学生数据的合成材料完成静音预览；把地图事实、变量含义和课件出处交由学科教师核定。"
+      ],
+      "capabilities": [
+        "官方README说明每课由TypeScript互动场景、Markdown讲稿及场景同步指令、YAML配置构成。",
+        "支持浏览器DOM/SVG/Canvas/WebGL场景；播放时间轴可寻址，旁白、字幕和场景动作同步，学习者可在讲解中操作并暂停探索。",
+        "可选LLM助教可读取课程脚本与当前场景状态并控制场景；课程可编译并发布为Hugging Face Space。",
+        "仓库提供静音预览、课程检查和示例课；Node.js 22+、Git和pnpm用于本地开发。"
+      ],
+      "dependencies": [
+        "本地开发需Node.js 22或更新版本、Git与pnpm。",
+        "AI助教及部分托管语音需要服务端配置密钥；官方说明密钥不进入浏览器，生产配置需审查数据流和服务费用。",
+        "发布到Hugging Face Spaces需其CLI及账号；厚外大屏集成需单独做嵌入、网络和设备检查。"
+      ],
+      "limitations": [
+        "这是课程制作工具，不是LMS、作业批改系统或学生成长档案；官方功能说明不等于厚外运行或课堂效果。",
+        "时间线跳转、旁白同步和中文字体/语音质量仍须在目标浏览器、设备及具体课程里验证。",
+        "AI助教和托管语音属于可选依赖；商业部署前还需核对服务条款、数据出境、费用、字体与教学素材版权。"
+      ],
+      "license": "GitHub仓库声明Apache-2.0；代码再利用须保留许可与版权声明，课程脚本、语音和第三方素材另行核权。",
+      "commercial": "可先评估校本交互课件模板、教师共创和制作培训；需逐项确认代码、课程素材及语音/模型服务的商业使用条件。",
+      "promptNotes": [
+        "先检查厚外现有班务屏和课件链接能力，做增量式单页微课，不搭建账号、排行榜或新LMS。",
+        "按山地迎风坡/背风坡降水设计一个SVG场景、一个风向变量、讲解字幕、暂停预测题和时间轴；所有学科事实由教师提供或核准。",
+        "实现可寻址播放状态、静音预览、键盘/触屏操作和教师编辑说明；采用合成材料验收并列出需要实测的问题。",
+        "AI助教与语音先关闭；若后续启用，检查密钥服务端保管、数据流、费用和访问控制。"
+      ],
+      "relatedScenes": [
+        "ot-scene-C12",
+        "ot-scene-C13",
+        "ot-scene-C34"
+      ],
+      "sources": [
+        {
+          "title": "scienceetonnante/tangible 官方README与最新示例",
+          "url": "https://github.com/scienceetonnante/tangible#readme",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Tangible 官方课程开发文档",
+          "url": "https://github.com/scienceetonnante/tangible/blob/master/DOCUMENTATION.md",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "官方交互课程示例：Why adaptive optimizers exist",
+          "url": "https://huggingface.co/spaces/dlouapre/tangible-optimizers",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Apache-2.0许可原文",
+          "url": "https://github.com/scienceetonnante/tangible/blob/master/LICENSE",
+          "date": "2026-12-17"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/images/daily/2026-12-17/tangible-geography.svg",
+          "type": "教学用法示意图（内部界面待补）",
+          "caption": "厚外初中地理微课的交互与讲解关系示意，非Tangible原产品截图；变量、地图与结论待教师审核。",
+          "sourceUrl": "https://github.com/scienceetonnante/tangible#readme"
+        }
+      ]
+    }
+  ]
+}
