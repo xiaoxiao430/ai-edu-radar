@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-20",
   "account": {
     "name": "OurTeacher App",
     "url": "https://www.douyin.com/user/MS4wLjABAAAAAq_DPKtVxWmXbAOFcv2WtcRHNbN9aMzs_LVs0fdJu70",
     "company": "上海皑顿信息技术有限公司"
   },
-  "scope": "保留原34条资料，另有49条补充记录（含45条官方作品和4条其他作者已筛除）。默认仅呈现实用内容组，同功能合并留源；官网工具和教程不冒充抖音作品。2026-11-15新增1条班务大屏教程直链，仅合并来源，不增加已核功能。",
+  "scope": "截至2026-12-20按可访问的公开搜索索引补充OurTeacher官方作品；共记录85条发现项，包含纳入、同功能合并和排除记录。该数字不代表账号完整作品数，未获得完整目录。",
   "coverage": {
     "reportedAccountTotal": 2394,
     "reportedAccountTotalContext": "用户提供的主页截图显示2394件作品；不是本轮实时拉取的作品总数。",
-    "discoveredCount": 84,
+    "discoveredCount": 85,
     "originalBaselineCount": 34,
-    "newDiscoveredCount": 50,
-    "directPostCount": 78,
+    "newDiscoveredCount": 51,
+    "directPostCount": 79,
     "unresolvedPostLinks": 6,
     "includedCount": 32,
-    "mergedCount": 26,
+    "mergedCount": 27,
     "excludedCount": 26,
-    "retainedSourceCount": 58,
+    "retainedSourceCount": 59,
     "complete": false,
     "limitation": "主页正常请求返回空内容，未认证的公开作品列表接口返回403，封面CDN部分返回403或超时；搜索与聚合页不能证明覆盖全账号。聚合页会变动推荐条目，未把聚合页编号当成作品编号。",
     "nextStep": "取得通过平台正常公开页面或账号合法导出得到的作品清单后，按作品ID去重导入；先核对作者和内容，补齐未覆盖作品，再做纳入、合并或排除。没有完整清单前保持“未完成全量核对”。",
-    "officialAccountRecordCount": 80,
+    "officialAccountRecordCount": 81,
     "otherAuthorExcludedCount": 4,
     "qualityReview": "纯外观、仅有题名和效果宣传不列入默认实用清单；同功能版本或装饰素材仅合并留源。数量表示资料记录，不等于独立产品或功能数。",
-    "newOfficialPostCount": 46
+    "newOfficialPostCount": 47
   },
   "selectionPolicy": {
     "include": "有明确教学、班级工作或运行支持任务，能说明操作、输入输出或验收点。",
@@ -91,6 +91,14 @@
       "result": "再次检索命中2026-11-23作品“互动工具可以置顶了”（作品ID 7711320523619241243），与既有条目相同；题名、作者、日期可核，正文不可读。本轮无新增可读教学内容，未重复入库。公开主页作品列表仍无法读取，coverage.complete继续为false。",
       "sourceUrls": [
         "https://www.douyin.com/video/7711320523619241243"
+      ]
+    },
+    {
+      "checkedAt": "2026-12-20",
+      "endpointType": "OurTeacher期末复习课堂PK公开作品索引及可见作者评论",
+      "result": "公开索引显示作品“期末复习课堂pk新游戏上线啦！”，作者OurTeacher App，发布日期2026-12-09 21:00；可见评论中作者回复题库可自行上传，并确认其他学科题库可自定义。未取得可读视频画面/完整正文，不核验实际操作和课堂表现；账号完整作品目录仍不可访问。",
+      "sourceUrls": [
+        "https://www.douyin.com/video/7717250154545433882"
       ]
     }
   ],
@@ -3176,7 +3184,7 @@
           "type": "同功能官方教程参考图",
           "caption": "同功能官方教程参考画面，非本抖音作品画面；官方教程 32.0 秒：选择教材单元并显示习作要求；画面是语文工具。",
           "sourceUrl": "https://otf-pub-cdn.ourteacher.cc/ourai-admin/assets/c850fd39/video_ourteacher%E8%AF%9D%E9%A2%98_%E4%BD%9C%E6%96%87%E6%89%B9..._0.mp4",
-          "timeSeconds": 32.0
+          "timeSeconds": 32
         },
         {
           "src": "assets/images/tutorials/source-00-1.jpg",
@@ -3590,6 +3598,42 @@
       "images": [],
       "note": "仅为入口便利性更新，缺少正文和具体教学应用说明，按筛选规则暂不纳入实用场景库。",
       "trialStatus": "未完整播放视频；未登录试用或课堂验证。"
+    },
+    {
+      "id": "dy-video-7717250154545433882",
+      "postId": "7717250154545433882",
+      "title": "期末复习课堂PK新游戏上线啦！",
+      "url": "https://www.douyin.com/video/7717250154545433882",
+      "sourcePage": "https://www.douyin.com/video/7717250154545433882",
+      "author": "OurTeacher App",
+      "authorStatus": "公开搜索索引标明OurTeacher App作者；官方账号评论回复与该作品索引关联。",
+      "publishedAt": "2026-12-09 21:00",
+      "verifiedAt": "2026-12-20",
+      "sourceType": "公开搜索索引及可见作者评论",
+      "linkKind": "作品直链",
+      "summary": "公开索引标题指向期末复习课堂PK游戏；可见评论中，OurTeacher App作者回复称题库可自行上传，并确认其他学科题库可自定义。未读取视频画面或完整操作流程，因此不扩写对战规则、题型或运行效果。",
+      "reviewStatus": "已核作品页公开索引的题名、作者、日期与直链，并核对可见作者评论；视频正文未能完整读取，未登录或试用。",
+      "newCapabilityVerified": true,
+      "valueReason": "作为已有宠物PK题库玩法的新增公开来源，记录“可自行上传题库、其他学科可自定义”的作者回复，方便厚外教师优先核对题库创建和学科适配；仍需实际试用确认操作路径、设备兼容和课堂规则。",
+      "relatedSceneIds": [
+        "ot-scene-C58"
+      ],
+      "relatedToolIds": [],
+      "decision": "merge",
+      "duplicateOf": "dy-video-7655656541965520174",
+      "images": [],
+      "note": "只作为已有宠物PK/题库功能的同功能来源合并，不另计独立功能；评论是作者公开回复，不等同于视频演示或本校实测。",
+      "trialStatus": "未完整播放视频；未登录试用、未核验功能或开展课堂验证。",
+      "stages": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "通用"
+      ],
+      "category": "课堂互动与复习",
+      "mappingNote": "沿用已有班级PK题库相关场景；年段与学科是资料整理建议，不表示逐段实测。"
     }
   ],
   "researchRounds": [
@@ -3634,6 +3678,13 @@
       "newOfficialPostLinks": 0,
       "recoveredExistingLinks": 1,
       "scope": "使用公开搜索结果再次核对官方账号入口；命中既有2026-11-23作品，无新增可读教学用法。公开主页列表仍不可读，未绕过登录或访问限制；不新增记录，coverage.complete维持false。"
+    },
+    {
+      "round": "2026-12-20 OurTeacher课堂PK题库来源补查",
+      "queryCount": 2,
+      "newOfficialPostLinks": 1,
+      "recoveredExistingLinks": 0,
+      "scope": "公开搜索索引补得2026-12-09官方课堂PK作品及作者关于自上传/自定义学科题库的公开回复；作为已有宠物PK题库功能的同功能来源合并，不扩写未核视频内容。账号完整作品清单未取得，coverage.complete保持false。"
     }
   ]
 }
