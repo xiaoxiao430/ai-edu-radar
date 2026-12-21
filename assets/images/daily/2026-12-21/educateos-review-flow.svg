@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="680" rx="34" fill="#f3f8ff"/>
+<rect x="34" y="34" width="1132" height="612" rx="28" fill="#ffffff" stroke="#c9ddf5" stroke-width="3"/>
+<text x="78" y="102" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="34" font-weight="700" fill="#14345b">EducateOS｜教师审核后再进入学习流程</text>
+<text x="80" y="144" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="19" fill="#385a80">厚外教学改造示意 · 虚构课程数据 · 非产品截图</text>
+<rect x="76" y="192" width="300" height="264" rx="22" fill="#eef5ff" stroke="#4285d4" stroke-width="3"/>
+<circle cx="124" cy="244" r="26" fill="#2f6fbd"/><text x="116" y="253" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="24" font-weight="700" fill="#fff">1</text>
+<text x="164" y="250" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="25" font-weight="700" fill="#173b66">教师备课</text>
+<text x="108" y="303" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="19" fill="#27496f">• 选本课目标与授权材料</text>
+<text x="108" y="342" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="19" fill="#27496f">• 生成活动、题目与量规草稿</text>
+<text x="108" y="381" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="19" fill="#27496f">• 教师核对、修改、批准</text>
+<rect x="450" y="192" width="300" height="264" rx="22" fill="#effbf6" stroke="#36a77b" stroke-width="3"/>
+<circle cx="498" cy="244" r="26" fill="#21845f"/><text x="490" y="253" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="24" font-weight="700" fill="#fff">2</text>
+<text x="538" y="250" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="25" font-weight="700" fill="#15563f">学生学习</text>
+<text x="482" y="303" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="19" fill="#245d49">• 依年段呈现任务与材料</text>
+<text x="482" y="342" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="19" fill="#245d49">• 交作业，按量规获得反馈</text>
+<text x="482" y="381" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="19" fill="#245d49">• AI只给提示，不代写答案</text>
+<rect x="824" y="192" width="300" height="264" rx="22" fill="#fff7ed" stroke="#e69a3d" stroke-width="3"/>
+<circle cx="872" cy="244" r="26" fill="#c87514"/><text x="864" y="253" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="24" font-weight="700" fill="#fff">3</text>
+<text x="912" y="250" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="25" font-weight="700" fill="#74400b">家校与成长</text>
+<text x="856" y="303" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="19" fill="#724a21">• 教师决定何时分享反馈</text>
+<text x="856" y="342" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="19" fill="#724a21">• 仅汇总可行动的学习下一步</text>
+<text x="856" y="381" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="19" fill="#724a21">• 不自动写入厚外成长档案</text>
+<path d="M390 324h46m-16-16 16 16-16 16M764 324h46m-16-16 16 16-16 16" fill="none" stroke="#54789f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="76" y="490" width="1048" height="104" rx="18" fill="#173b66"/>
+<text x="106" y="534" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="21" font-weight="700" fill="#ffffff">先借鉴：课程模块、审核状态、量规反馈和家校可见范围</text>
+<text x="106" y="570" font-family="Microsoft YaHei,微软雅黑,sans-serif" font-size="18" fill="#e4f0ff">实际应用需核对本地部署、权限、数据合规、费用与中文学科内容；项目尚未在真实学校运行。</text>
+</svg>
