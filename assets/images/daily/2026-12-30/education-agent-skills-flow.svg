@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+<title id="title">厚外教师AI技能工作流示意</title><desc id="desc">五步教师审核流程示意图，不是Education Agent Skills产品截图。</desc>
+<rect width="1200" height="680" rx="34" fill="#f4f9ff"/>
+<rect x="34" y="34" width="1132" height="612" rx="28" fill="#fff" stroke="#c9ddf6" stroke-width="3"/>
+<text x="74" y="112" font-family="Microsoft YaHei, sans-serif" font-size="40" font-weight="700" fill="#102b52">教师AI技能：从备课草稿到可用任务</text>
+<text x="76" y="156" font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#34516f">厚外教学用法示意 · 不是产品界面或课堂实测</text>
+<rect x="75" y="205" width="220" height="108" rx="20" fill="#e4f1ff" stroke="#2580d8" stroke-width="3"/>
+<text x="102" y="250" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#103b6c">① 选技能</text><text x="102" y="284" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#254765">目标 / 学科 / 学段</text>
+<path d="M302 258h37m-12-12 12 12-12 12" fill="none" stroke="#1769aa" stroke-width="5"/>
+<rect x="350" y="205" width="220" height="108" rx="20" fill="#e7f8ee" stroke="#23a05a" stroke-width="3"/>
+<text x="377" y="250" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#165b35">② 出草稿</text><text x="377" y="284" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#315943">任务 / 提问 / 反馈</text>
+<path d="M577 258h37m-12-12 12 12-12 12" fill="none" stroke="#1769aa" stroke-width="5"/>
+<rect x="625" y="205" width="220" height="108" rx="20" fill="#fff4dc" stroke="#e3a326" stroke-width="3"/>
+<text x="652" y="250" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#795111">③ 学科核查</text><text x="652" y="284" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#665438">来源 / 答案 / 年段</text>
+<path d="M852 258h37m-12-12 12 12-12 12" fill="none" stroke="#1769aa" stroke-width="5"/>
+<rect x="900" y="205" width="220" height="108" rx="20" fill="#f2eaff" stroke="#8950c7" stroke-width="3"/>
+<text x="927" y="250" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#52257e">④ 教师批准</text><text x="927" y="284" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#59446e">修改 / 拒绝 / 发布</text>
+<path d="M1010 324v54H186v39" fill="none" stroke="#1769aa" stroke-width="5"/>
+<path d="M174 405l12 12 12-12" fill="none" stroke="#1769aa" stroke-width="5"/>
+<rect x="75" y="430" width="1045" height="126" rx="22" fill="#102b52"/>
+<text x="106" y="478" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#fff">⑤ 接入厚外现有流程</text>
+<text x="106" y="520" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#d8ebff">班务屏发布审核资源 · 成长档案留学生真实作品与教师反馈 · 不另建学生数据</text>
+<rect x="75" y="581" width="1045" height="34" rx="14" fill="#fff0ed"/>
+<text x="92" y="605" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#8c352c">学生姓名、作品和档案不输入公共模型；技能库不代替教师判断。</text>
+</svg>
